@@ -24,6 +24,8 @@ configs:
 
 Daily observations of advertised text model rates and workload costs from [Deep Stack](https://ds.agency). Each file is a chronological series. The train split exposes all rows for dataset readers.
 
+[Compare two models](https://huggingface.co/spaces/ds-agency/ai-cost-compare) · [GitHub](https://github.com/ds-agency/ai-market-data) · [Examples](#examples) · [Reuse](#reuse)
+
 ## Daily market snapshot
 
 ![Daily medians for inference cost, coding cost, blended token price and context length](market.svg)
@@ -49,10 +51,42 @@ Each chart shows up to 30 daily observations. The counts refer to the latest sna
 
 Inference and coding include fixed request fees without cache discounts. The price metric excludes fixed request fees. The set of eligible listings can change day to day. These estimates do not measure answer quality, throughput or actual bills.
 
-## Example
+## Examples
 
 For 1,000 uncached chat calls, multiply the input rate by 2 and the output rate by 0.5, then add 1,000 times the per-request fee.
 
-## Provenance
+Run these examples from the repository root. Each returns the latest median inference cost in USD per 1,000 calls.
 
-Deep Stack records daily UTC snapshots of the [OpenRouter catalog](https://openrouter.ai/api/v1/models). See the [methodology and charts](https://ds.agency/indexes) and [public API](https://ds.agency/api). Cite Deep Stack AI Market with the observation date and model ID. Upstream model names and rates belong to their respective providers. No additional license for third-party material is granted.
+### Python 3
+
+```python
+import csv
+with open("data/indexes.csv", encoding="utf-8", newline="") as file:
+    latest = max(csv.DictReader(file), key=lambda row: row["date_utc"])
+print(latest["date_utc"], latest["inference_value"])
+```
+
+### JavaScript (Node.js)
+
+```js
+const { readFileSync } = require("node:fs");
+const lines = readFileSync("data/indexes.csv", "utf8").trim().split(/\r?\n/);
+const [date, cost] = lines.at(-1).split(",");
+console.log(date, Number(cost));
+```
+
+### DuckDB
+
+```sql
+SELECT date_utc, inference_value
+FROM read_csv_auto('data/indexes.csv')
+ORDER BY date_utc DESC LIMIT 1;
+```
+
+## Reuse
+
+Deep Stack releases its own calculated indexes, chart and explanatory text under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The code examples use MIT. The dedication excludes `data/prices.csv` and third-party rights. See [terms by file](https://github.com/ds-agency/ai-market-data/blob/main/LICENSE.md).
+
+Deep Stack records daily UTC snapshots of the [OpenRouter catalog](https://openrouter.ai/api/v1/models). See the [methodology and charts](https://ds.agency/indexes) and [public API](https://ds.agency/api).
+
+Suggested citation: Deep Stack, *AI Market*, observation date and model ID or index name, https://ds.agency/indexes. [Citation metadata](https://github.com/ds-agency/ai-market-data/blob/main/CITATION.cff).

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please include the observation date and model ID or index name."
+type: dataset
+title: Deep Stack AI Market
+authors:
+  - name: Deep Stack
+    website: https://ds.agency
+repository-code: https://github.com/ds-agency/ai-market-data
+url: https://ds.agency/indexes
+license-url: https://github.com/ds-agency/ai-market-data/blob/main/LICENSE.md
