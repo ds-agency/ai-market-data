@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="602" viewBox="0 0 1080 602" role="img" aria-labelledby="t">
+<title id="t">Deep Stack • Median market indexes, daily UTC snapshots</title>
+<rect width="1080" height="602" rx="16" fill="#101114"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f7f7f5">
+<text x="32" y="44" text-anchor="start" fill="#ffffff" font-size="30" font-weight="700">ds</text>
+<text x="72" y="44" text-anchor="start" fill="#ff504d" font-size="28" font-weight="700">_</text>
+<text x="110" y="43" text-anchor="start" fill="#ffffff" font-size="23" font-weight="600">AI market medians</text>
+<text x="1048" y="42" text-anchor="end" fill="#b8bec7" font-size="17" font-weight="400">24 Dec 2026 – 30 Dec 2026  /  UTC</text>
+<rect x="24" y="70" width="508" height="234" rx="10" fill="#1b1d22"/>
+<text x="44" y="101" text-anchor="start" fill="#fafafa" font-size="19" font-weight="600">Inference</text>
+<text x="512" y="101" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">319 listings</text>
+<text x="44" y="144" text-anchor="start" fill="#ffffff" font-size="31" font-weight="700">$1.80</text>
+<text x="512" y="143" text-anchor="end" fill="#b8bec7" font-size="16" font-weight="400">per 1,000 calls</text>
+<path d="M142 173H504" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M142 215H504" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M142 257H504" stroke="#383c43" stroke-dasharray="4 5"/>
+<text x="130" y="178" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">$1.82</text>
+<text x="130" y="262" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">$1.80</text>
+<path d="M142.00 257.00L202.33 173.00" stroke="#ff6862" stroke-width="3"/>
+<path d="M202.33 173.00L262.67 173.00" stroke="#ff6862" stroke-width="3"/>
+<path d="M262.67 173.00L323.00 173.00" stroke="#ff6862" stroke-width="3"/>
+<path d="M323.00 173.00L383.33 173.00" stroke="#ff6862" stroke-width="3"/>
+<path d="M383.33 173.00L443.67 257.00" stroke="#ff6862" stroke-width="3"/>
+<path d="M443.67 257.00L504.00 257.00" stroke="#ff6862" stroke-width="3"/>
+<circle cx="142.00" cy="257.00" r="3" fill="#ff6862"/>
+<circle cx="202.33" cy="173.00" r="3" fill="#ff6862"/>
+<circle cx="262.67" cy="173.00" r="3" fill="#ff6862"/>
+<circle cx="323.00" cy="173.00" r="3" fill="#ff6862"/>
+<circle cx="383.33" cy="173.00" r="3" fill="#ff6862"/>
+<circle cx="443.67" cy="257.00" r="3" fill="#ff6862"/>
+<circle cx="504.00" cy="257.00" r="5" fill="#ff6862"/>
+<text x="142" y="288" text-anchor="start" fill="#b8bec7" font-size="15" font-weight="400">24 Dec</text>
+<text x="504" y="288" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">30 Dec</text>
+<rect x="548" y="70" width="508" height="234" rx="10" fill="#1b1d22"/>
+<text x="568" y="101" text-anchor="start" fill="#fafafa" font-size="19" font-weight="600">Coding</text>
+<text x="1036" y="101" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">318 listings</text>
+<text x="568" y="144" text-anchor="start" fill="#ffffff" font-size="31" font-weight="700">$0.14</text>
+<text x="1036" y="143" text-anchor="end" fill="#b8bec7" font-size="16" font-weight="400">per simulated task</text>
+<path d="M666 173H1028" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M666 215H1028" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M666 257H1028" stroke="#383c43" stroke-dasharray="4 5"/>
+<text x="654" y="220" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">$0.14</text>
+<path d="M666.00 215.00L726.33 215.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M726.33 215.00L786.67 215.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M786.67 215.00L847.00 215.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M847.00 215.00L907.33 215.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M907.33 215.00L967.67 215.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M967.67 215.00L1028.00 215.00" stroke="#68d8c2" stroke-width="3"/>
+<circle cx="666.00" cy="215.00" r="3" fill="#68d8c2"/>
+<circle cx="726.33" cy="215.00" r="3" fill="#68d8c2"/>
+<circle cx="786.67" cy="215.00" r="3" fill="#68d8c2"/>
+<circle cx="847.00" cy="215.00" r="3" fill="#68d8c2"/>
+<circle cx="907.33" cy="215.00" r="3" fill="#68d8c2"/>
+<circle cx="967.67" cy="215.00" r="3" fill="#68d8c2"/>
+<circle cx="1028.00" cy="215.00" r="5" fill="#68d8c2"/>
+<text x="666" y="288" text-anchor="start" fill="#b8bec7" font-size="15" font-weight="400">24 Dec</text>
+<text x="1028" y="288" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">30 Dec</text>
+<rect x="24" y="320" width="508" height="234" rx="10" fill="#1b1d22"/>
+<text x="44" y="351" text-anchor="start" fill="#fafafa" font-size="19" font-weight="600">Blended price</text>
+<text x="512" y="351" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">319 listings</text>
+<text x="44" y="394" text-anchor="start" fill="#ffffff" font-size="31" font-weight="700">$0.75</text>
+<text x="512" y="393" text-anchor="end" fill="#b8bec7" font-size="16" font-weight="400">per 1M tokens</text>
+<path d="M142 423H504" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M142 465H504" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M142 507H504" stroke="#383c43" stroke-dasharray="4 5"/>
+<text x="130" y="428" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">$0.80625</text>
+<text x="130" y="512" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">$0.75</text>
+<path d="M142.00 507.00L202.33 423.00" stroke="#ff6862" stroke-width="3"/>
+<path d="M202.33 423.00L262.67 469.67" stroke="#ff6862" stroke-width="3"/>
+<path d="M262.67 469.67L323.00 469.67" stroke="#ff6862" stroke-width="3"/>
+<path d="M323.00 469.67L383.33 469.67" stroke="#ff6862" stroke-width="3"/>
+<path d="M383.33 469.67L443.67 507.00" stroke="#ff6862" stroke-width="3"/>
+<path d="M443.67 507.00L504.00 507.00" stroke="#ff6862" stroke-width="3"/>
+<circle cx="142.00" cy="507.00" r="3" fill="#ff6862"/>
+<circle cx="202.33" cy="423.00" r="3" fill="#ff6862"/>
+<circle cx="262.67" cy="469.67" r="3" fill="#ff6862"/>
+<circle cx="323.00" cy="469.67" r="3" fill="#ff6862"/>
+<circle cx="383.33" cy="469.67" r="3" fill="#ff6862"/>
+<circle cx="443.67" cy="507.00" r="3" fill="#ff6862"/>
+<circle cx="504.00" cy="507.00" r="5" fill="#ff6862"/>
+<text x="142" y="538" text-anchor="start" fill="#b8bec7" font-size="15" font-weight="400">24 Dec</text>
+<text x="504" y="538" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">30 Dec</text>
+<rect x="548" y="320" width="508" height="234" rx="10" fill="#1b1d22"/>
+<text x="568" y="351" text-anchor="start" fill="#fafafa" font-size="19" font-weight="600">Context window</text>
+<text x="1036" y="351" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">319 listings</text>
+<text x="568" y="394" text-anchor="start" fill="#ffffff" font-size="31" font-weight="700">400,000</text>
+<text x="1036" y="393" text-anchor="end" fill="#b8bec7" font-size="16" font-weight="400">tokens</text>
+<path d="M666 423H1028" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M666 465H1028" stroke="#383c43" stroke-dasharray="4 5"/>
+<path d="M666 507H1028" stroke="#383c43" stroke-dasharray="4 5"/>
+<text x="654" y="470" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">400,000</text>
+<path d="M666.00 465.00L726.33 465.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M726.33 465.00L786.67 465.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M786.67 465.00L847.00 465.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M847.00 465.00L907.33 465.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M907.33 465.00L967.67 465.00" stroke="#68d8c2" stroke-width="3"/>
+<path d="M967.67 465.00L1028.00 465.00" stroke="#68d8c2" stroke-width="3"/>
+<circle cx="666.00" cy="465.00" r="3" fill="#68d8c2"/>
+<circle cx="726.33" cy="465.00" r="3" fill="#68d8c2"/>
+<circle cx="786.67" cy="465.00" r="3" fill="#68d8c2"/>
+<circle cx="847.00" cy="465.00" r="3" fill="#68d8c2"/>
+<circle cx="907.33" cy="465.00" r="3" fill="#68d8c2"/>
+<circle cx="967.67" cy="465.00" r="3" fill="#68d8c2"/>
+<circle cx="1028.00" cy="465.00" r="5" fill="#68d8c2"/>
+<text x="666" y="538" text-anchor="start" fill="#b8bec7" font-size="15" font-weight="400">24 Dec</text>
+<text x="1028" y="538" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">30 Dec</text>
+<text x="32" y="584" text-anchor="start" fill="#b8bec7" font-size="15" font-weight="400">Source  /  OpenRouter catalog</text>
+<text x="1048" y="584" text-anchor="end" fill="#b8bec7" font-size="15" font-weight="400">Daily snapshots  •  USD  •  ds.agency</text>
+</g></svg>

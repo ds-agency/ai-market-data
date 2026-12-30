@@ -24,6 +24,14 @@ configs:
 
 Daily observations of advertised text model rates and workload costs from [Deep Stack](https://ds.agency). Each file is a chronological series. The train split exposes all rows for dataset readers.
 
+## Daily market snapshot
+
+![Daily medians for inference cost, coding cost, blended token price and context length](market.svg)
+
+Each chart shows up to 30 daily observations. The counts refer to the latest snapshot. Each panel uses its own scale. Missing days break the line.
+
+[Interactive charts](https://ds.agency/indexes) · [Download the series](data/indexes.csv) · [Hugging Face dataset](https://huggingface.co/datasets/ds-agency/ai-market-data)
+
 ## Rates
 
 [prices.csv](data/prices.csv) has one row per UTC snapshot date and OpenRouter listing ID. Input, output and cached input prices use USD per million tokens. The request fee is USD per call. Context is in tokens. Blank fields indicate unavailable values. Zero denotes a reported zero rate. Rolling aliases may change underlying models. An absent listing on a date does not establish that the provider retired it.
