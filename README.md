@@ -22,9 +22,46 @@ configs:
 
 # Deep Stack AI Market
 
-Daily observations of advertised text model rates and workload costs from [Deep Stack](https://ds.agency). Each file is a chronological series. The train split exposes all rows for dataset readers.
+Compare **LLM API prices** and estimate what a workload costs across models. Deep Stack records advertised OpenRouter rates daily, starting on 24 December 2026. Both CSV files use UTC dates. The Hugging Face `train` split contains the complete time series for each configuration.
 
-[Compare two models](https://huggingface.co/spaces/ds-agency/ai-cost-compare) · [GitHub](https://github.com/ds-agency/ai-market-data) · [Examples](#examples) · [Reuse](#reuse)
+**What does a million chat requests cost?** On 30 December 2026 the median for 319 eligible listings was $1.80 per 1,000 requests. At that rate, one million requests would cost $1,800. This example assumes 2,000 input tokens and 500 output tokens per call, with no cache hits. Actual costs depend on the model and routing.
+
+[Estimate your bill](https://ds.agency/tools/llm-cost?utm_source=github&utm_medium=dataset&utm_campaign=quickstart) · [Explore the dashboard](https://ds.agency/market/dashboard?utm_source=github&utm_medium=dataset&utm_campaign=quickstart) · [Compare two models](https://huggingface.co/spaces/ds-agency/ai-cost-compare)
+
+## Choose a file
+
+| Question | Download CSV | Hugging Face config |
+|---|---|---|
+| What did a specific listing cost on a given date? | [Model prices](https://raw.githubusercontent.com/ds-agency/ai-market-data/main/data/prices.csv) | `prices` |
+| How did typical workload costs change? | [Daily indexes](https://raw.githubusercontent.com/ds-agency/ai-market-data/main/data/indexes.csv) | `indexes` |
+
+[GitHub](https://github.com/ds-agency/ai-market-data) · [Hugging Face](https://huggingface.co/datasets/ds-agency/ai-market-data) · [Examples](#examples) · [Reuse by file](#reuse)
+
+## Quick start without a clone
+
+Run this with Python 3 to calculate the latest median bill for a million chat requests. Change the request count to match your own volume.
+
+```python
+import csv
+from decimal import Decimal
+from urllib.request import urlopen
+
+requests = 1_000_000
+url = "https://raw.githubusercontent.com/ds-agency/ai-market-data/main/data/indexes.csv"
+with urlopen(url, timeout=20) as response:
+    rows = csv.DictReader(response.read().decode("utf-8").splitlines())
+    latest = max(rows, key=lambda row: row["date_utc"])
+bill = Decimal(latest["inference_value"]) * requests / 1000
+print(latest["date_utc"], f"USD {bill:,.2f}")
+```
+
+With the Hugging Face `datasets` package, load either configuration directly.
+
+```python
+from datasets import load_dataset
+prices = load_dataset("ds-agency/ai-market-data", "prices", split="train")
+print(prices[-1])
+```
 
 ## Daily market snapshot
 
