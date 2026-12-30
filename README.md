@@ -1,0 +1,50 @@
+---
+pretty_name: Deep Stack AI Market
+language:
+- en
+tags:
+- llm
+- inference
+- pricing
+- openrouter
+- time-series
+configs:
+- config_name: prices
+  default: true
+  data_files:
+  - split: train
+    path: data/prices.csv
+- config_name: indexes
+  data_files:
+  - split: train
+    path: data/indexes.csv
+---
+
+# Deep Stack AI Market
+
+Daily observations of advertised text model rates and workload costs from [Deep Stack](https://ds.agency). Each file is a chronological series. The train split exposes all rows for dataset readers.
+
+## Rates
+
+[prices.csv](data/prices.csv) has one row per UTC snapshot date and OpenRouter listing ID. Input, output and cached input prices use USD per million tokens. The request fee is USD per call. Context is in tokens. Blank fields indicate unavailable values. Zero denotes a reported zero rate. Rolling aliases may change underlying models. An absent listing on a date does not establish that the provider retired it.
+
+## Indexes
+
+[indexes.csv](data/indexes.csv) reports the median and eligible listing count for each metric. Eligible models have positive input and output rates, known context, no leading tilde or colon variant, and sufficient context for the selected workload.
+
+| Metric | Definition |
+|---|---|
+| inference | USD per 1,000 calls with 2,000 input and 500 output tokens per call |
+| coding | USD per simulated task with 20 calls of 4,000 input and 3,000 output tokens |
+| price | USD per million tokens at a 75% input and 25% output mix |
+| context | Advertised context length in tokens |
+
+Inference and coding include fixed request fees without cache discounts. The price metric excludes fixed request fees. The set of eligible listings can change day to day. These estimates do not measure answer quality, throughput or actual bills.
+
+## Example
+
+For 1,000 uncached chat calls, multiply the input rate by 2 and the output rate by 0.5, then add 1,000 times the per-request fee.
+
+## Provenance
+
+Deep Stack records daily UTC snapshots of the [OpenRouter catalog](https://openrouter.ai/api/v1/models). See the [methodology and charts](https://ds.agency/indexes) and [public API](https://ds.agency/api). Cite Deep Stack AI Market with the observation date and model ID. Upstream model names and rates belong to their respective providers. No additional license for third-party material is granted.
